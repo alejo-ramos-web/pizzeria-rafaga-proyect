@@ -1,0 +1,2 @@
+@php $lt = $logoTam ?? 26; $lc = $logoColor ?? '#b5372a'; $lf = $logoFondo ?? '#fdf1ee'; @endphp
+<svg width="{{ $lt }}" height="{{ $lt }}" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="{{ $lc }}"/><path d="M11 11 L11 1 A10 10 0 0 1 20.5 8 Z" fill="{{ $lf }}"/><circle cx="7" cy="13" r="1.6" fill="{{ $lf }}"/><circle cx="12" cy="16" r="1.6" fill="{{ $lf }}"/><circle cx="14.5" cy="11.5" r="1.3" fill="{{ $lf }}"/></svg>
